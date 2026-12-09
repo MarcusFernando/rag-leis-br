@@ -1,0 +1,267 @@
+{
+  "score": 9,
+  "total": 10,
+  "db_sha256": "7714f123a09d3b1680582abba271c9bd9aa291980c749c09887fec77ae26c024",
+  "resultados": [
+    {
+      "numero": 1,
+      "hit": true,
+      "top5": [
+        [
+          "constituicao.md",
+          5
+        ],
+        [
+          "federal/leis-ordinarias/2002/lei-10406-2002-01-10.md",
+          91
+        ],
+        [
+          "federal/leis-ordinarias/2018/lei-13709-2018-08-14.md",
+          24
+        ],
+        [
+          "federal/leis-complementares/2025/lcp-214-2025-01-16.md",
+          473
+        ],
+        [
+          "federal/leis-ordinarias/2002/lei-10406-2002-01-10.md",
+          787
+        ]
+      ]
+    },
+    {
+      "numero": 2,
+      "hit": true,
+      "top5": [
+        [
+          "constituicao.md",
+          7
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          7
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          643
+        ],
+        [
+          "constituicao.md",
+          250
+        ],
+        [
+          "federal/leis-complementares/2025/lcp-214-2025-01-16.md",
+          267
+        ]
+      ]
+    },
+    {
+      "numero": 3,
+      "hit": true,
+      "top5": [
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          482
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          479
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          766
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          193
+        ],
+        [
+          "federal/leis-ordinarias/2002/lei-10406-2002-01-10.md",
+          602
+        ]
+      ]
+    },
+    {
+      "numero": 4,
+      "hit": false,
+      "top5": [
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          492
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          239
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          237
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          861
+        ],
+        [
+          "federal/leis-complementares/2025/lcp-214-2025-01-16.md",
+          31
+        ]
+      ]
+    },
+    {
+      "numero": 5,
+      "hit": true,
+      "top5": [
+        [
+          "federal/leis-ordinarias/1998/lei-9610-1998-02-19.md",
+          8
+        ],
+        [
+          "federal/leis-ordinarias/1998/lei-9610-1998-02-19.md",
+          45
+        ],
+        [
+          "federal/leis-ordinarias/1998/lei-9610-1998-02-19.md",
+          18
+        ],
+        [
+          "federal/leis-ordinarias/2018/lei-13709-2018-08-14.md",
+          58
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          721
+        ]
+      ]
+    },
+    {
+      "numero": 6,
+      "hit": true,
+      "top5": [
+        [
+          "federal/leis-complementares/2006/lcp-123-2006-12-14.md",
+          26
+        ],
+        [
+          "federal/leis-complementares/2006/lcp-123-2006-12-14.md",
+          13
+        ],
+        [
+          "federal/leis-complementares/2006/lcp-123-2006-12-14.md",
+          12
+        ],
+        [
+          "federal/leis-complementares/2006/lcp-123-2006-12-14.md",
+          18
+        ],
+        [
+          "federal/leis-complementares/2025/lcp-214-2025-01-16.md",
+          430
+        ]
+      ]
+    },
+    {
+      "numero": 7,
+      "hit": true,
+      "top5": [
+        [
+          "federal/leis-ordinarias/1966/lei-5172-1966-10-25.md",
+          149
+        ],
+        [
+          "federal/leis-ordinarias/2002/lei-10406-2002-01-10.md",
+          186
+        ],
+        [
+          "federal/leis-ordinarias/1966/lei-5172-1966-10-25.md",
+          106
+        ],
+        [
+          "federal/leis-complementares/2025/lcp-214-2025-01-16.md",
+          341
+        ],
+        [
+          "federal/leis-complementares/2025/lcp-214-2025-01-16.md",
+          428
+        ]
+      ]
+    },
+    {
+      "numero": 8,
+      "hit": true,
+      "top5": [
+        [
+          "federal/leis-ordinarias/1966/lei-5172-1966-10-25.md",
+          97
+        ],
+        [
+          "federal/leis-ordinarias/1966/lei-5172-1966-10-25.md",
+          4
+        ],
+        [
+          "federal/leis-ordinarias/1966/lei-5172-1966-10-25.md",
+          167
+        ],
+        [
+          "federal/leis-ordinarias/1966/lei-5172-1966-10-25.md",
+          3
+        ],
+        [
+          "federal/leis-ordinarias/1966/lei-5172-1966-10-25.md",
+          179
+        ]
+      ]
+    },
+    {
+      "numero": 9,
+      "hit": true,
+      "top5": [
+        [
+          "federal/leis-ordinarias/2018/lei-13709-2018-08-14.md",
+          55
+        ],
+        [
+          "federal/leis-ordinarias/2018/lei-13709-2018-08-14.md",
+          46
+        ],
+        [
+          "federal/leis-complementares/2025/lcp-214-2025-01-16.md",
+          131
+        ],
+        [
+          "federal/leis-complementares/2006/lcp-123-2006-12-14.md",
+          18
+        ],
+        [
+          "federal/leis-ordinarias/2018/lei-13709-2018-08-14.md",
+          7
+        ]
+      ]
+    },
+    {
+      "numero": 10,
+      "hit": true,
+      "top5": [
+        [
+          "federal/leis-ordinarias/1998/lei-9609-1998-02-19.md",
+          5
+        ],
+        [
+          "federal/leis-ordinarias/2002/lei-10406-2002-01-10.md",
+          722
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          449
+        ],
+        [
+          "federal/decretos-lei/1943/del-5452-1943-05-01.md",
+          2
+        ],
+        [
+          "federal/leis-ordinarias/1998/lei-9609-1998-02-19.md",
+          4
+        ]
+      ]
+    }
+  ]
+}
