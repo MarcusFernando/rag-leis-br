@@ -1,5 +1,7 @@
 # Consulta de legislação com busca híbrida e MCP
 
+[![testes](https://github.com/MarcusFernando/rag-leis-br/actions/workflows/testes.yml/badge.svg?branch=main)](https://github.com/MarcusFernando/rag-leis-br/actions/workflows/testes.yml)
+
 Projeto de portfólio. Implementação preparada por worker de IA sob direção de Marcus Fernando; não há declaração de desenvolvimento integral sem assistência. O projeto busca trechos: não é resposta jurídica, não substitui conferência profissional e não certifica vigência, atualidade, integralidade nem exatidão de conversão/OCR.
 
 ## O que contém
